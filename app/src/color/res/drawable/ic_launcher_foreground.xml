@@ -6,7 +6,7 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <group android:rotation="-8" android:pivotX="54" android:pivotY="54">
+    <group android:rotation="-8" android:scaleX="0.86" android:scaleY="0.86" android:pivotX="54" android:pivotY="54">
         <!-- soft shadow -->
         <path android:pathData="M38,33 H74 a6,6 0 0,1 6,6 V77 a6,6 0 0,1 -6,6 H38 a6,6 0 0,1 -6,-6 V39 a6,6 0 0,1 6,-6 Z" android:fillColor="#40000000" />
         <!-- body -->
