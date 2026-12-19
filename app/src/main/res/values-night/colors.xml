@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme, same palette as the reference calculator. -->
+    <color name="ink">#E3E3E3</color>
+    <color name="paper">#1C1B1F</color>
+    <color name="icon">#C7C7C7</color>
+    <color name="result_text">#D5C2D7</color>
+    <color name="ac_text">#D8E2FF</color>
+    <color name="eq_icon">#2E2A30</color>
+    <color name="divider">#00000000</color>
+    <color name="panel">#2A292E</color>
+</resources>

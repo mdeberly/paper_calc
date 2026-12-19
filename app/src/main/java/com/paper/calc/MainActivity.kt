@@ -117,7 +117,7 @@ class MainActivity : BaseActivity() {
 
     private fun setFunctionsOpen(open: Boolean) {
         fnPanel.visibility = if (open) View.VISIBLE else View.GONE
-        keyFn.setBackgroundResource(if (open) R.drawable.key_fn_open_bg else 0)
+        keyFn.setBackgroundResource(if (open) R.drawable.key_fn_open_bg else R.drawable.key_fn_bg)
         keyFn.setTextColor(getColor(if (open) R.color.paper else R.color.ink))
     }
 
@@ -134,8 +134,36 @@ class MainActivity : BaseActivity() {
 
     /** Recomputes the result on every key press. */
     private fun refresh() {
-        tvExpression.text = format.formatExpression(calc.expression)
+        val text = format.formatExpression(calc.expression)
+        tvExpression.text = text
+        fitExpression(text)
         tvResult.text = resultText()
+    }
+
+    /**
+     * Large font while the operation is short; shrinks as it grows so it stays on
+     * one line, down to a minimum size, then wraps onto further lines.
+     */
+    private fun fitExpression(text: String) {
+        val available = tvExpression.width - tvExpression.paddingLeft - tvExpression.paddingRight
+        if (available <= 0) {
+            // Not laid out yet: try again once the view has its size.
+            tvExpression.post { if (tvExpression.width > 0) fitExpression(text) }
+            return
+        }
+        val max = resources.getDimension(R.dimen.expr_text_max)
+        val min = resources.getDimension(R.dimen.expr_text_min)
+        val step = android.util.TypedValue.applyDimension(
+            android.util.TypedValue.COMPLEX_UNIT_SP, 1f, resources.displayMetrics
+        )
+        val paint = android.text.TextPaint(tvExpression.paint)
+        var size = max
+        while (size > min) {
+            paint.textSize = size
+            if (paint.measureText(text) <= available) break
+            size -= step
+        }
+        tvExpression.setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, size.coerceAtLeast(min))
     }
 
     private fun resultText(): String {

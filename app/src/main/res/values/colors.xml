@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Light theme (e-ink): pure black on white. Dark overrides in values-night. -->
     <color name="ink">#000000</color>
     <color name="paper">#FFFFFF</color>
+    <color name="icon">#000000</color>
+    <color name="result_text">#000000</color>
+    <color name="ac_text">#000000</color>
+    <color name="eq_icon">#FFFFFF</color>
+    <color name="divider">#000000</color>
+    <color name="key_digit">#3F3F45</color>
+    <color name="key_op">#3B4664</color>
+    <color name="key_ac">#2A51A7</color>
+    <color name="key_eq">#D5C2D7</color>
+    <color name="panel">#FFFFFF</color>
     <color name="flag_blue">#002395</color>
     <color name="flag_red">#ED2939</color>
 </resources>

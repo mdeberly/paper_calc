@@ -44,14 +44,11 @@
             android:layout_height="0dp"
             android:layout_marginEnd="8dp"
             android:layout_weight="1"
-            android:autoSizeMaxTextSize="@dimen/expr_text_max"
-            android:autoSizeMinTextSize="16sp"
-            android:autoSizeStepGranularity="1sp"
-            android:autoSizeTextType="uniform"
             android:fontFamily="sans-serif"
             android:gravity="bottom|end"
             android:includeFontPadding="false"
-            android:maxLines="2"
+            android:maxLines="3"
+            android:textSize="@dimen/expr_text_max"
             android:textColor="@color/ink"
             android:textIsSelectable="false" />
 
@@ -68,13 +65,13 @@
             android:gravity="center_vertical|end"
             android:includeFontPadding="false"
             android:maxLines="1"
-            android:textColor="@color/ink" />
+            android:textColor="@color/result_text" />
     </LinearLayout>
 
     <View
         android:layout_width="match_parent"
         android:layout_height="2.5dp"
-        android:background="@color/ink" />
+        android:background="@color/divider" />
 
     <!-- ========================= KEYPAD ========================== -->
     <LinearLayout
@@ -93,11 +90,14 @@
             android:layout_height="0dp"
             android:layout_weight="1">
 
-            <TextView android:id="@+id/key_clear" style="@style/Key" android:text="AC" />
+            <TextView android:id="@+id/key_clear" style="@style/Key" android:text="AC"
+                android:background="@drawable/key_ac_bg" android:textColor="@color/ac_text" />
             <TextView android:id="@+id/key_fn" style="@style/Key" android:text="f(x)"
+                android:background="@drawable/key_fn_bg"
                 android:textSize="@dimen/fn_key_text"
                 android:contentDescription="@string/functions" />
             <TextView android:id="@+id/key_paren" style="@style/Key" android:text="( )"
+                android:background="@drawable/key_fn_bg"
                 android:contentDescription="@string/parentheses" />
             <ImageButton android:id="@+id/key_div" style="@style/OpKey" android:src="@drawable/ic_divide"
                 android:contentDescription="÷" />
@@ -192,7 +192,7 @@
 
             <TextView android:id="@+id/key_0" style="@style/Key" android:text="0" />
             <TextView android:id="@+id/key_dot" style="@style/Key" android:text="." />
-            <ImageButton android:id="@+id/key_back" style="@style/OpKey" android:background="@null"
+            <ImageButton android:id="@+id/key_back" style="@style/OpKey" android:background="@drawable/key_digit_bg"
                 android:src="@drawable/ic_backspace" android:contentDescription="@string/backspace" />
             <ImageButton android:id="@+id/key_eq" style="@style/OpKey" android:background="@drawable/key_eq_bg"
                 android:src="@drawable/ic_equals" android:contentDescription="=" />

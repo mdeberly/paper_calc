@@ -90,6 +90,19 @@
                 <RadioButton android:id="@+id/rb_haptic_strong" style="@style/Option" android:text="@string/haptic_strong" />
             </RadioGroup>
 
+            <!-- Theme -->
+            <TextView style="@style/SectionTitle" android:text="@string/theme" />
+
+            <RadioGroup
+                android:id="@+id/rg_theme"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RadioButton android:id="@+id/rb_theme_light" style="@style/Option" android:text="@string/theme_light" />
+                <RadioButton android:id="@+id/rb_theme_dark" style="@style/Option" android:text="@string/theme_dark" />
+                <RadioButton android:id="@+id/rb_theme_system" style="@style/Option" android:text="@string/theme_system" />
+            </RadioGroup>
+
             <!-- Language -->
             <TextView style="@style/SectionTitle" android:text="@string/language" />
 

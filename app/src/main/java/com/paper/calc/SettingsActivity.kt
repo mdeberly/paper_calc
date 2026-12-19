@@ -58,6 +58,22 @@ class SettingsActivity : BaseActivity() {
         findViewById<RadioButton>(R.id.rb_copy_result).onTap { }
         rgCopy.setOnCheckedChangeListener { _, id -> prefs.copyResultOnly = id == R.id.rb_copy_result }
 
+        val themeIds = mapOf(
+            Prefs.THEME_LIGHT to R.id.rb_theme_light,
+            Prefs.THEME_DARK to R.id.rb_theme_dark,
+            Prefs.THEME_SYSTEM to R.id.rb_theme_system,
+        )
+        val rgTheme = findViewById<RadioGroup>(R.id.rg_theme)
+        rgTheme.check(themeIds[prefs.theme] ?: R.id.rb_theme_light)
+        themeIds.values.forEach { id -> findViewById<RadioButton>(id).onTap { } }
+        rgTheme.setOnCheckedChangeListener { _, id ->
+            val theme = themeIds.entries.firstOrNull { it.value == id }?.key ?: Prefs.THEME_LIGHT
+            if (theme != prefs.theme) {
+                prefs.theme = theme
+                recreate()
+            }
+        }
+
         val hapticIds = mapOf(
             Prefs.HAPTIC_OFF to R.id.rb_haptic_off,
             Prefs.HAPTIC_LIGHT to R.id.rb_haptic_light,
