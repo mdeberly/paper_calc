@@ -46,8 +46,4 @@
     <string name="haptic_light">Słaba</string>
     <string name="haptic_medium">Średnia</string>
     <string name="haptic_strong">Silna</string>
-    <string name="theme">Motyw</string>
-    <string name="theme_light">Jasny (najlepszy dla E Ink)</string>
-    <string name="theme_dark">Ciemny</string>
-    <string name="theme_system">Jak w telefonie</string>
 </resources>

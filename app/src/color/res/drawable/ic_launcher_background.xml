@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colour version: sunset gradient with a few floating sparkles and dots. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0 H108 V108 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="0" android:startY="0" android:endX="108" android:endY="108">
+                <item android:offset="0" android:color="#FF5B3FD6" />
+                <item android:offset="0.5" android:color="#FFE0479E" />
+                <item android:offset="1" android:color="#FFFFA94D" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M27,27 l1.6,4.4 l4.4,1.6 l-4.4,1.6 l-1.6,4.4 l-1.6,-4.4 l-4.4,-1.6 l4.4,-1.6 Z" android:fillColor="#FFFFE66D" />
+    <path android:pathData="M83,72 l1.2,3.3 l3.3,1.2 l-3.3,1.2 l-1.2,3.3 l-1.2,-3.3 l-3.3,-1.2 l3.3,-1.2 Z" android:fillColor="#FFFFFFFF" />
+    <path android:pathData="M82,30 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0 Z" android:fillColor="#FF7CF5D2" />
+    <path android:pathData="M23,78 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0 Z" android:fillColor="#FFFFE66D" />
+</vector>

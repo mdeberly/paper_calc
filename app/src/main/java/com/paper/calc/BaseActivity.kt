@@ -18,14 +18,12 @@ abstract class BaseActivity : Activity() {
 
     protected lateinit var prefs: Prefs
     private var appliedLanguage: String = ""
-    private var appliedTheme: Int = Prefs.THEME_LIGHT
     private var vibrator: Vibrator? = null
 
     override fun attachBaseContext(newBase: Context) {
         val p = Prefs(newBase)
         appliedLanguage = p.language
-        appliedTheme = p.theme
-        super.attachBaseContext(wrap(newBase, appliedLanguage, appliedTheme))
+        super.attachBaseContext(wrap(newBase, appliedLanguage))
     }
 
     override fun onCreate(savedInstanceState: android.os.Bundle?) {
@@ -42,8 +40,8 @@ abstract class BaseActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
-        // Language or theme changed in the settings while this screen was in the back stack.
-        if (prefs.language != appliedLanguage || prefs.theme != appliedTheme) recreate()
+        // Language changed in the settings while this screen was in the back stack.
+        if (prefs.language != appliedLanguage) recreate()
     }
 
     /** Short "click" vibration, if enabled. */
@@ -119,20 +117,13 @@ abstract class BaseActivity : Activity() {
             "sv" to "Svenska",
         )
 
-        /** Applies the in-app language and the light / dark theme to [base]. */
-        fun wrap(base: Context, language: String, theme: Int): Context {
-            if (language.isEmpty() && theme == Prefs.THEME_SYSTEM) return base
+        /** Applies the in-app language to [base]. */
+        fun wrap(base: Context, language: String): Context {
+            if (language.isEmpty()) return base
+            val locale = Locale.forLanguageTag(language)
+            Locale.setDefault(locale)
             val config = Configuration(base.resources.configuration)
-            if (language.isNotEmpty()) {
-                val locale = Locale.forLanguageTag(language)
-                Locale.setDefault(locale)
-                config.setLocale(locale)
-            }
-            if (theme != Prefs.THEME_SYSTEM) {
-                val night = if (theme == Prefs.THEME_DARK) Configuration.UI_MODE_NIGHT_YES
-                else Configuration.UI_MODE_NIGHT_NO
-                config.uiMode = (config.uiMode and Configuration.UI_MODE_NIGHT_MASK.inv()) or night
-            }
+            config.setLocale(locale)
             return base.createConfigurationContext(config)
         }
     }

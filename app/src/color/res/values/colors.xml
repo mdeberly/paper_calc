@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Dark theme, same palette as the reference calculator. -->
+    <!-- Colour version: dark palette (overrides main/res/values/colors.xml). -->
     <color name="ink">#E3E3E3</color>
     <color name="paper">#1C1B1F</color>
     <color name="icon">#C7C7C7</color>

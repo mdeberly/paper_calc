@@ -32,12 +32,17 @@ Chaque push construit l'APK via GitHub Actions (onglet *Actions*, artefact `Pape
 Pour publier une release : créer un tag `v1.0` et le pousser ; l'APK est alors joint à la
 [dernière release](https://github.com/mdeberly/paper_calc/releases/latest).
 
+Deux éditions sont construites :
+- `PaperCALC.apk` : édition E Ink (affichage clair noir sur blanc), paquet `com.paper.calc` ;
+- `PaperCALC-Color.apk` : édition couleur (affichage sombre, icône colorée), paquet `com.paper.calc.color`,
+  installable à côté de l'édition E Ink.
+
 Installation sur le Kompakt : copier l'APK sur le téléphone (ou via `adb install PaperCALC.apk`).
 
 ## Compilation locale
 
 ```
-./gradlew testDebugUnitTest assembleRelease
+./gradlew testEinkDebugUnitTest assembleRelease
 ```
 
 Nécessite le SDK Android (compileSdk 34) et un JDK 17+.

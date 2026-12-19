@@ -40,10 +40,6 @@ class Prefs(context: Context) {
         get() = sp.getBoolean(KEY_COPY_RESULT_ONLY, false)
         set(value) = sp.edit().putBoolean(KEY_COPY_RESULT_ONLY, value).apply()
 
-    /** Display theme: [THEME_LIGHT] (default, best for e-ink), [THEME_DARK] or [THEME_SYSTEM]. */
-    var theme: Int
-        get() = sp.getInt(KEY_THEME, THEME_LIGHT)
-        set(value) = sp.edit().putInt(KEY_THEME, value).apply()
 
     /** Language tag ("" = follow the system). */
     var language: String
@@ -98,9 +94,6 @@ class Prefs(context: Context) {
     companion object {
         const val HISTORY_SIZE = 20
 
-        const val THEME_LIGHT = 0
-        const val THEME_DARK = 1
-        const val THEME_SYSTEM = 2
 
         const val HAPTIC_OFF = 0
         const val HAPTIC_LIGHT = 1
@@ -115,7 +108,6 @@ class Prefs(context: Context) {
         private const val KEY_HAPTIC = "haptic"
         private const val KEY_HAPTIC_LEVEL = "haptic_level"
         private const val KEY_COPY_RESULT_ONLY = "copy_result_only"
-        private const val KEY_THEME = "theme"
         private const val KEY_LANGUAGE = "language"
         private const val KEY_EXPR = "expression"
         private const val KEY_EXPR_SAVED = "expression_saved"

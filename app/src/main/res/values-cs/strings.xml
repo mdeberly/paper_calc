@@ -46,8 +46,4 @@
     <string name="haptic_light">Slabá</string>
     <string name="haptic_medium">Střední</string>
     <string name="haptic_strong">Silná</string>
-    <string name="theme">Motiv</string>
-    <string name="theme_light">Světlý (ideální pro E Ink)</string>
-    <string name="theme_dark">Tmavý</string>
-    <string name="theme_system">Podle telefonu</string>
 </resources>

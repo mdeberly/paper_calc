@@ -46,8 +46,4 @@
     <string name="haptic_light">Suave</string>
     <string name="haptic_medium">Média</string>
     <string name="haptic_strong">Forte</string>
-    <string name="theme">Tema</string>
-    <string name="theme_light">Claro (ideal para E Ink)</string>
-    <string name="theme_dark">Escuro</string>
-    <string name="theme_system">Igual ao telefone</string>
 </resources>

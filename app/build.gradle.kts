@@ -11,8 +11,8 @@ android {
         applicationId = "com.paper.calc"
         minSdk = 26
         targetSdk = 34
-        versionCode = 17
-        versionName = "1.38"
+        versionCode = 18
+        versionName = "1.39"
     }
 
     // One fixed signing key for every build: Android only accepts an update
@@ -34,6 +34,20 @@ android {
         release {
             isMinifyEnabled = false
             signingConfig = signingConfigs.getByName("release")
+        }
+    }
+
+    // Two editions built from the same code:
+    //  - eink:  light black-on-white display only (package com.paper.calc, updates earlier versions)
+    //  - color: dark colour display only, with a colourful icon; its own package so both can be installed.
+    flavorDimensions += "edition"
+    productFlavors {
+        create("eink") {
+            dimension = "edition"
+        }
+        create("color") {
+            dimension = "edition"
+            applicationIdSuffix = ".color"
         }
     }
 

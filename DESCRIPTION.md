@@ -47,8 +47,11 @@ that moves when it doesn't have to.
 
 ## Install
 
-1. Download `PaperCALC.apk` from the
-   [latest release](https://github.com/mdeberly/paper_calc/releases/latest).
+1. Download the edition you want from the
+   [latest release](https://github.com/mdeberly/paper_calc/releases/latest):
+   - `PaperCALC.apk`: the E Ink edition, crisp black on white.
+   - `PaperCALC-Color.apk`: the colour edition for regular phones, dark display with colourful keys.
+     Both can be installed side by side.
 2. Open it on your Kompakt (allow installation from unknown sources if asked), or run
    `adb install PaperCALC.apk`.
 3. To check for updates later, go to **⋮ → About → Check for the latest release**.

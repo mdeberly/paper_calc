@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Light theme (e-ink): pure black on white. Dark overrides in values-night. -->
+    <!-- Light theme (e-ink): pure black on white. The colour version overrides these in src/color/res. -->
     <color name="ink">#000000</color>
     <color name="paper">#FFFFFF</color>
     <color name="icon">#000000</color>

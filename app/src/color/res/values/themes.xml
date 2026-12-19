@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Dark theme: same structure as values/themes.xml, dark platform parents. -->
+    <!-- Colour version: same structure as main/res/values/themes.xml, dark platform parents. -->
     <style name="Theme.PaperCalc" parent="@android:style/Theme.DeviceDefault.NoActionBar">
         <item name="android:windowBackground">@color/paper</item>
         <item name="android:colorBackground">@color/paper</item>
