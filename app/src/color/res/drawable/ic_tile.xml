@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colour edition Quick Settings tile: four circled operation signs (the system tints it). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M2.3999999999999995,6.8 a4.4,4.4 0 1,0 8.8,0 a4.4,4.4 0 1,0 -8.8,0 Z M12.799999999999999,6.8 a4.4,4.4 0 1,0 8.8,0 a4.4,4.4 0 1,0 -8.8,0 Z M2.3999999999999995,17.2 a4.4,4.4 0 1,0 8.8,0 a4.4,4.4 0 1,0 -8.8,0 Z M12.799999999999999,17.2 a4.4,4.4 0 1,0 8.8,0 a4.4,4.4 0 1,0 -8.8,0 Z" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.2" />
+    <path android:pathData="M5.0,6.8 H8.6 M15.76,5.359999999999999 L18.64,8.24 M18.64,5.359999999999999 L15.76,8.24 M5.0,17.2 H8.6 M6.8,15.399999999999999 V19.0 M15.399999999999999,17.2 H19.0" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.2" android:strokeLineCap="round" />
+    <path android:pathData="M16.7,15.85 a0.5,0.5 0 1,0 1.0,0 a0.5,0.5 0 1,0 -1.0,0 Z M16.7,18.55 a0.5,0.5 0 1,0 1.0,0 a0.5,0.5 0 1,0 -1.0,0 Z" android:fillColor="#FFFFFFFF" />
+</vector>

@@ -11,8 +11,8 @@ android {
         applicationId = "com.paper.calc"
         minSdk = 26
         targetSdk = 34
-        versionCode = 20
-        versionName = "1.41"
+        versionCode = 21
+        versionName = "1.42"
     }
 
     // One fixed signing key for every build: Android only accepts an update
