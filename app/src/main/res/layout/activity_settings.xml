@@ -88,6 +88,7 @@
                 <RadioButton android:id="@+id/rb_haptic_light" style="@style/Option" android:text="@string/haptic_light" />
                 <RadioButton android:id="@+id/rb_haptic_medium" style="@style/Option" android:text="@string/haptic_medium" />
                 <RadioButton android:id="@+id/rb_haptic_strong" style="@style/Option" android:text="@string/haptic_strong" />
+                <RadioButton android:id="@+id/rb_haptic_system" style="@style/Option" android:text="@string/haptic_system" />
             </RadioGroup>
 
             <!-- Language -->

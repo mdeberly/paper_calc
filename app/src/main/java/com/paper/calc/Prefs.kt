@@ -25,7 +25,7 @@ class Prefs(context: Context) {
         get() = sp.getString(KEY_GROUP, null)?.firstOrNull() ?: ','
         set(value) = sp.edit().putString(KEY_GROUP, value.toString()).apply()
 
-    /** Haptic feedback strength: [HAPTIC_OFF], [HAPTIC_LIGHT], [HAPTIC_MEDIUM] or [HAPTIC_STRONG]. */
+    /** Haptic feedback strength: [HAPTIC_OFF], [HAPTIC_LIGHT], [HAPTIC_MEDIUM], [HAPTIC_STRONG] or [HAPTIC_SYSTEM]. */
     var hapticLevel: Int
         get() = when {
             sp.contains(KEY_HAPTIC_LEVEL) -> sp.getInt(KEY_HAPTIC_LEVEL, HAPTIC_MEDIUM)
@@ -99,6 +99,8 @@ class Prefs(context: Context) {
         const val HAPTIC_LIGHT = 1
         const val HAPTIC_MEDIUM = 2
         const val HAPTIC_STRONG = 3
+        /** Use the phone's own touch-feedback setting. */
+        const val HAPTIC_SYSTEM = 4
 
         /** Group separator used for "space". */
         const val SPACE = NumberFormat.SPACE

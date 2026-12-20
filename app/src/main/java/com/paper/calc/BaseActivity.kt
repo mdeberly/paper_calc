@@ -7,6 +7,7 @@ import android.os.Build
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.os.VibratorManager
+import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
 import android.view.View
 import android.widget.ImageButton
@@ -48,12 +49,18 @@ abstract class BaseActivity : Activity() {
     fun haptic() = vibrate(prefs.hapticLevel)
 
     /**
-     * Vibrates for the given strength level (0 = off). Very short pulses are not
+     * Vibrates for the given strength level (0 = off, [Prefs.HAPTIC_SYSTEM] = phone settings). Very short pulses are not
      * felt on the Kompakt's vibration motor, so the shortest level is 35 ms and
      * the full amplitude is used when the motor supports amplitude control.
      */
     fun vibrate(level: Int) {
         if (level <= Prefs.HAPTIC_OFF) return
+        if (level == Prefs.HAPTIC_SYSTEM) {
+            // Standard key feedback: follows the phone's own "touch feedback"
+            // setting (on/off and strength), like the system keyboard.
+            window?.decorView?.performHapticFeedback(HapticFeedbackConstants.VIRTUAL_KEY)
+            return
+        }
         val v = vibrator ?: return
         if (!v.hasVibrator()) return
         val ms = HAPTIC_MS[level.coerceIn(1, HAPTIC_MS.size - 1)]

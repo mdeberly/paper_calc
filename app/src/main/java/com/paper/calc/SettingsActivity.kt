@@ -63,6 +63,7 @@ class SettingsActivity : BaseActivity() {
             Prefs.HAPTIC_LIGHT to R.id.rb_haptic_light,
             Prefs.HAPTIC_MEDIUM to R.id.rb_haptic_medium,
             Prefs.HAPTIC_STRONG to R.id.rb_haptic_strong,
+            Prefs.HAPTIC_SYSTEM to R.id.rb_haptic_system,
         )
         val rgHaptic = findViewById<RadioGroup>(R.id.rg_haptic)
         rgHaptic.check(hapticIds[prefs.hapticLevel] ?: R.id.rb_haptic_medium)

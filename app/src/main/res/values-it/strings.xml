@@ -46,4 +46,5 @@
     <string name="haptic_light">Leggera</string>
     <string name="haptic_medium">Media</string>
     <string name="haptic_strong">Forte</string>
+    <string name="haptic_system">Impostazioni del telefono</string>
 </resources>
